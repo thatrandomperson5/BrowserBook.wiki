@@ -1,4 +1,4 @@
-## Docs:
+# Docs:
 * Home
 * Getting Started
 * Other
