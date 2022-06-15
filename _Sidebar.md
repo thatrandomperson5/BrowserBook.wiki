@@ -1,3 +1,3 @@
 # Docs:
-*### Getting Started
-*### Other
+* ### Getting Started
+* ### Other
